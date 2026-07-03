@@ -459,7 +459,7 @@ The following Go features are **not yet supported** or only partially supported:
 - **`recover`** — no-op placeholder
 - **Most of the standard library** — only selected packages are mapped
 
-## Contributing / Extending
+## Sponsors / Contributing / Extending
 
 - WhatsApp +34 93 3900 538
 
